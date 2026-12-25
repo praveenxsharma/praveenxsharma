@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="172" viewBox="0 0 720 172" role="img" aria-labelledby="title desc">
+  <title id="title">Ease Your Mind by More Ease</title>
+  <desc id="desc">An original illustrated cassette label. Side A, R&amp;B/Soul.</desc>
+  <rect width="720" height="172" rx="10" fill="#f6eacf"/>
+  <g transform="translate(20 22)">
+    <rect x="1" y="1" width="198" height="125" rx="12" fill="#203b34"/>
+    <rect x="11" y="12" width="178" height="77" rx="7" fill="#f5bd70"/>
+    <path d="M18 29h160m-160 4h160" stroke="#40564a" stroke-width="2"/>
+    <rect x="41" y="42" width="117" height="37" rx="18" fill="#233a32"/>
+    <path d="M75 50h49v20H75Z" fill="#a3714c"/>
+    <path d="M82 56h35v8H82Z" fill="#5d4636"/>
+    <g fill="#f6eacf" stroke="#203b34" stroke-width="2">
+      <circle cx="59" cy="60" r="12"/><circle cx="140" cy="60" r="12"/>
+    </g>
+    <g fill="#203b34"><circle cx="59" cy="60" r="5"/><circle cx="140" cy="60" r="5"/></g>
+    <path d="m34 122 11-20h111l11 20" fill="#314b40" stroke="#8b9c83" stroke-width="1.5"/>
+    <g fill="#eee0c1"><circle cx="13" cy="112" r="2.5"/><circle cx="186" cy="112" r="2.5"/><circle cx="56" cy="116" r="3"/><circle cx="144" cy="116" r="3"/></g>
+  </g>
+  <path d="M243 22v128" stroke="#b4a487" stroke-dasharray="3 5"/>
+  <g fill="#182d28">
+    <text x="265" y="45" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="18" letter-spacing="2">SIDE A / R&amp;B·SOUL</text>
+    <text x="262" y="99" font-family="system-ui, 'DejaVu Sans', sans-serif" font-size="45" font-weight="700" letter-spacing="-1.5">Ease Your Mind</text>
+    <text x="265" y="139" font-family="system-ui, 'DejaVu Sans', sans-serif" font-size="29">More Ease</text>
+  </g>
+</svg>
