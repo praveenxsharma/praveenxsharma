@@ -2,15 +2,13 @@
 
 # Praveen Sharma
 
-### `I T A C H I`
-
-**Web Security Researcher · Linux Enthusiast · AOSP Developer**
+**Web Security Researcher, Linux Enthusiast, and DevOps Developer**
 
 [![Browse repositories](https://img.shields.io/badge/Browse_repositories-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/praveenxsharma?tab=repositories)
 
 </div>
 
-## `~ $ whoami`
+## `itachi@arch:~$ whoami`
 
 ```rust
 let profile = Developer {
@@ -25,15 +23,32 @@ let profile = Developer {
 
 > Can't decide what to do, so I do everything!
 
-## `~ $ ls ~/toolkit`
+## `~ $ tree ~/toolkit`
 
-| Directory | Tools & technologies |
-| :--- | :--- |
-| `security/` | `Burp Suite` · `Metasploit` · `Wireshark` |
-| `languages/` | `C` · `C++` · `Java` · `Go` · `Python` · `Bash` |
-| `web-data/` | `HTML5` · `CSS3` · `JavaScript` · `MongoDB` |
-| `systems/` | `Linux` · `Arch Linux` · `Debian` · `BlackArch` · `Parrot OS` · `Ubuntu` · `Kali Linux` |
-| `devtools/` | `Git` · `Docker` · `VS Code` |
+```text
+toolkit/
+|
++-- security/
+|   Burp Suite     Metasploit
+|   Wireshark
+|
++-- languages/
+|   C    C++       Java    Go
+|   Python         Bash
+|
++-- web-data/
+|   HTML5          CSS3
+|   JavaScript     MongoDB
+|
++-- systems/
+|   Linux          Arch Linux
+|   Debian         Ubuntu
+|   BlackArch      Parrot OS
+|   Kali Linux
+|
+`-- devtools/
+    Git   Docker   VS Code
+```
 
 ## `~ $ cat ~/.earworm`
 
