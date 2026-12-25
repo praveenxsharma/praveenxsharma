@@ -10,7 +10,7 @@ os = "Arch Linux"
 compositor = "Hyprland"
 
 [phone]
-os = "MistOS"
+os = "Axion OS"
 ```
 
 ## What's in my toolkit?
